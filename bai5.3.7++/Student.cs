@@ -4,11 +4,8 @@ namespace bai5._3._7__
 {
     public class Student
     {
-        [DisplayName("Mã")]
+        [DisplayName("Mã SV")]
         public int Id { get; set; }
-
-        [DisplayName("MSSV")]
-        public string MSSV { get; set; } = string.Empty;
 
         [DisplayName("Họ và tên")]
         public required string FullName { get; set; }
@@ -24,7 +21,7 @@ namespace bai5._3._7__
 
         public override string ToString()
         {
-            return $"{Id} - {MSSV} - {FullName} - {Grade}";
+            return $"{Id} - {FullName} - {Grade}";
         }
     }
 }

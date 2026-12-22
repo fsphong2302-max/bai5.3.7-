@@ -79,7 +79,6 @@ namespace bai5._3._7__
         {
             if (dgvSinhVien.CurrentRow?.DataBoundItem is Student sv)
             {
-                txtMssv.Text = sv.MSSV;
                 txtHoTen.Text = sv.FullName;
                 txtDiem.Text = sv.Grade.ToString();
                 cboLop.SelectedValue = sv.ClassId;
@@ -89,12 +88,6 @@ namespace bai5._3._7__
         // ===== CREATE =====
         private async void btnThem_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(txtMssv.Text))
-            {
-                MessageBox.Show("Vui lòng nhập MSSV!");
-                return;
-            }
-
             if (string.IsNullOrWhiteSpace(txtHoTen.Text))
             {
                 MessageBox.Show("Vui lòng nhập họ tên!");
@@ -119,7 +112,6 @@ namespace bai5._3._7__
                 {
                     context.Students.Add(new Student
                     {
-                        MSSV = txtMssv.Text.Trim(),
                         FullName = txtHoTen.Text.Trim(),
                         Grade = diem,
                         ClassId = classId
@@ -129,7 +121,6 @@ namespace bai5._3._7__
 
                 lblTrangThai.Text = "Đã thêm sinh viên mới!";
                 lblTrangThai.ForeColor = Color.DarkGreen;
-                txtMssv.Clear();
                 txtHoTen.Clear();
                 txtDiem.Clear();
                 await TaiDanhSach();
@@ -147,12 +138,6 @@ namespace bai5._3._7__
             if (dgvSinhVien.CurrentRow?.DataBoundItem is not Student svDangChon)
             {
                 MessageBox.Show("Vui lòng chọn một dòng để sửa!");
-                return;
-            }
-
-            if (string.IsNullOrWhiteSpace(txtMssv.Text))
-            {
-                MessageBox.Show("Vui lòng nhập MSSV!");
                 return;
             }
 
@@ -181,7 +166,6 @@ namespace bai5._3._7__
                     Student? sv = await context.Students.FindAsync(svDangChon.Id);
                     if (sv != null)
                     {
-                        sv.MSSV = txtMssv.Text.Trim();
                         sv.FullName = txtHoTen.Text.Trim();
                         sv.Grade = diemMoi;
                         sv.ClassId = classId;
@@ -232,7 +216,6 @@ namespace bai5._3._7__
 
                 lblTrangThai.Text = "Đã xóa sinh viên!";
                 lblTrangThai.ForeColor = Color.DarkGreen;
-                txtMssv.Clear();
                 txtHoTen.Clear();
                 txtDiem.Clear();
                 await TaiDanhSach();

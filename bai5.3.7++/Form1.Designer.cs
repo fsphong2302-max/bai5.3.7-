@@ -29,8 +29,6 @@
         private void InitializeComponent()
         {
             lblTieuDe = new Label();
-            lblMssv = new Label();
-            txtMssv = new TextBox();
             lblHoTen = new Label();
             txtHoTen = new TextBox();
             lblDiem = new Label();
@@ -58,71 +56,55 @@
             lblTieuDe.Text = "QUẢN LÝ SINH VIÊN - EF CORE (CRUD ĐẦY ĐỦ)";
             lblTieuDe.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // lblMssv
-            // 
-            lblMssv.AutoSize = true;
-            lblMssv.Location = new Point(20, 63);
-            lblMssv.Name = "lblMssv";
-            lblMssv.Size = new Size(41, 15);
-            lblMssv.TabIndex = 1;
-            lblMssv.Text = "MSSV:";
-            // 
-            // txtMssv
-            // 
-            txtMssv.Location = new Point(66, 60);
-            txtMssv.Name = "txtMssv";
-            txtMssv.Size = new Size(105, 23);
-            txtMssv.TabIndex = 2;
-            // 
             // lblHoTen
             // 
             lblHoTen.AutoSize = true;
-            lblHoTen.Location = new Point(182, 63);
+            lblHoTen.Location = new Point(20, 63);
             lblHoTen.Name = "lblHoTen";
             lblHoTen.Size = new Size(51, 15);
-            lblHoTen.TabIndex = 3;
+            lblHoTen.TabIndex = 1;
             lblHoTen.Text = "Họ tên:";
             // 
             // txtHoTen
             // 
-            txtHoTen.Location = new Point(236, 60);
+            txtHoTen.Location = new Point(77, 60);
             txtHoTen.Name = "txtHoTen";
-            txtHoTen.Size = new Size(165, 23);
-            txtHoTen.TabIndex = 4;
+            txtHoTen.Size = new Size(210, 23);
+            txtHoTen.TabIndex = 2;
             // 
             // lblDiem
             // 
             lblDiem.AutoSize = true;
-            lblDiem.Location = new Point(412, 63);
+            lblDiem.Location = new Point(305, 63);
             lblDiem.Name = "lblDiem";
             lblDiem.Size = new Size(38, 15);
-            lblDiem.TabIndex = 5;
+            lblDiem.TabIndex = 3;
             lblDiem.Text = "Điểm:";
             // 
             // txtDiem
             // 
-            txtDiem.Location = new Point(454, 60);
+            txtDiem.Location = new Point(349, 60);
             txtDiem.Name = "txtDiem";
-            txtDiem.Size = new Size(68, 23);
-            txtDiem.TabIndex = 6;
+            txtDiem.Size = new Size(90, 23);
+            txtDiem.TabIndex = 4;
             // 
             // lblLop
             // 
             lblLop.AutoSize = true;
-            lblLop.Location = new Point(534, 63);
+            lblLop.Location = new Point(458, 63);
             lblLop.Name = "lblLop";
             lblLop.Size = new Size(30, 15);
-            lblLop.TabIndex = 7;
+            lblLop.TabIndex = 5;
             lblLop.Text = "Lớp:";
             // 
             // cboLop
             // 
             cboLop.DropDownStyle = ComboBoxStyle.DropDownList;
             cboLop.FormattingEnabled = true;
-            cboLop.Location = new Point(568, 60);
+            cboLop.Location = new Point(494, 60);
             cboLop.Name = "cboLop";
-            cboLop.Size = new Size(176, 23);
-            cboLop.TabIndex = 8;
+            cboLop.Size = new Size(250, 23);
+            cboLop.TabIndex = 6;
             // 
             // btnThem
             // 
@@ -217,8 +199,6 @@
             Controls.Add(lblDiem);
             Controls.Add(txtHoTen);
             Controls.Add(lblHoTen);
-            Controls.Add(txtMssv);
-            Controls.Add(lblMssv);
             Controls.Add(lblTieuDe);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
@@ -232,8 +212,6 @@
         #endregion
 
         private Label lblTieuDe;
-        private Label lblMssv;
-        private TextBox txtMssv;
         private Label lblHoTen;
         private TextBox txtHoTen;
         private Label lblDiem;
